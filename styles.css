@@ -86,12 +86,15 @@ header {
   height: 2.5em;
   position: fixed;
   top: 0;
+  transition: height 400ms;
 }
 
 nav {
   display: flex;
   flex-direction: column;
   visibility: collapse; /* don't display nav items initially */
+  opacity: 0;
+  transition: opacity 400;
 }
 
 svg.menu {
